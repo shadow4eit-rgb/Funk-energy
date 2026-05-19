@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Energías Renovables & Limpias – Edición Funk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navegación fija minimalista -->
+  <nav id="menu">
+    <a href="#eolica">🌬️</a>
+    <a href="#solar">☀️</a>
+    <a href="#hidroelectrica">💧</a>
+    <a href="#nuclear">⚛️</a>
+  </nav>
+
+  <!-- Sección EÓLICA -->
+  <section id="eolica" class="seccion-video">
+    <video autoplay muted loop playsinline class="video-fondo">
+      <source src="video/Eolica.mp4" type="video/mp4">
+    </video>
+    <div class="overlay">
+      <div class="contenido">
+        <img src="image/Turbina2.jfif" alt="" class="icono">
+        <h1>Energía Eólica</h1>
+        <p class="descripcion">El viento que baila al ritmo del funk.</p>
+        <button class="btn-info" data-energia="eolica">🔍 Datos clave</button>
+        <div class="datos-ocultos" id="datos-eolica">
+          <p>⚡ 2-3 MW por aerogenerador</p>
+          <p>🌍 7% de la electricidad mundial</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección SOLAR -->
+  <section id="solar" class="seccion-video">
+    <video autoplay muted loop playsinline class="video-fondo">
+      <source src="video/solar.mp4" type="video/mp4">
+    </video>
+    <div class="overlay">
+      <div class="contenido">
+        <img src="image/paneles solares.avif" alt="" class="icono">
+        <h1>Energía Solar</h1>
+        <p class="descripcion">El sol nunca había sonado tan funky.</p>
+        <button class="btn-info" data-energia="solar">🔍 Datos clave</button>
+        <div class="datos-ocultos" id="datos-solar">
+          <p>☀️ Paneles con 20% de eficiencia media</p>
+          <p>🔋 Baterías de ion-litio para almacenamiento</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección HIDROELÉCTRICA -->
+  <section id="hidroelectrica" class="seccion-video">
+    <video autoplay muted loop playsinline class="video-fondo">
+      <source src="video/Hidroeléctrica.mp4" type="video/mp4">
+    </video>
+    <div class="overlay">
+      <div class="contenido">
+        <img src="image/vector-illustration-hydropower-dam_961875-484609.avif" alt="" class="icono">
+        <h1>Energía Hidroeléctrica</h1>
+        <p class="descripcion">La fuerza del agua con ritmo imparable.</p>
+        <button class="btn-info" data-energia="hidroelectrica">🔍 Datos clave</button>
+        <div class="datos-ocultos" id="datos-hidroelectrica">
+          <p>💧 16% de la producción mundial</p>
+          <p>🏔️ Grandes presas y pequeñas centrales de paso</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección NUCLEAR (la del golpe maestro) -->
+  <section id="nuclear" class="seccion-video">
+    <video autoplay muted loop playsinline class="video-fondo">
+      <source src="video/Nuclear power.mp4" type="video/mp4">
+    </video>
+    <div class="overlay">
+      <div class="contenido">
+        <img src="image/Nuclear.webp" alt="" class="icono">
+        <h1>Energía Nuclear</h1>
+        <p class="descripcion">Fisión controlada, cero emisiones de carbono.</p>
+        <button class="btn-info" data-energia="nuclear">🔍 Datos clave</button>
+        <div class="datos-ocultos" id="datos-nuclear">
+          <p>⚛️ 10% de la electricidad mundial</p>
+          <p>🛡️ Máxima seguridad pasiva en nuevos reactores</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Control flotante de música funk -->
+  <div class="funk-control" id="funk-control">
+    <button id="funk-btn" aria-label="Activar música funk">
+      <span class="icono-funk">🎧</span>
+      <span class="texto-funk">Ponle funk</span>
+    </button>
+    <input type="range" id="volumen" min="0" max="1" step="0.1" value="0.4" class="volumen-slider">
+    <audio id="funk-audio" loop preload="auto">
+      <source src="Audio/Funki.mp3" type="Audio/mp3">
+    </audio>
+  </div>
+
+  <script src="scritp.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
